@@ -3,7 +3,7 @@ import toast from 'react-hot-toast'
 
 // Create main axios instance
 export const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || 'http://localhost:5000/api',
+  baseURL: import.meta.env.VITE_API_URL || 'http://localhost:5002/api',
   headers: {
     'Content-Type': 'application/json',
   },
@@ -160,7 +160,7 @@ api.interceptors.response.use(
 
 // Specialized axios instance for file uploads
 export const uploadAPI = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || 'http://localhost:5000/api',
+  baseURL: import.meta.env.VITE_API_URL || 'http://localhost:5002/api',
   headers: {
     'Content-Type': 'multipart/form-data',
   },

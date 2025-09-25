@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { useAuthStore } from '@/hooks/useAuthStore'
+import { useAuthStore } from '@/stores/authStore'
 import { Bell, User, LogOut } from 'lucide-react'
 
 const Navbar = () => {

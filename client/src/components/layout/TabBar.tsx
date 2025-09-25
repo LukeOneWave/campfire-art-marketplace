@@ -1,6 +1,6 @@
 import { NavLink } from 'react-router-dom'
 import { Heart, Search, MessageCircle, User, Plus } from 'lucide-react'
-import { useAuthStore } from '@/hooks/useAuthStore'
+import { useAuthStore } from '@/stores/authStore'
 
 const TabBar = () => {
   const { user } = useAuthStore()

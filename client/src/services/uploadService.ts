@@ -1,7 +1,7 @@
 import axios from 'axios'
 import { UploadedFile } from '../components/ui/ImageUpload'
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api'
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5002/api'
 
 export interface UploadResponse {
   message: string

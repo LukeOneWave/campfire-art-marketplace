@@ -679,7 +679,7 @@ UserSchema.methods.getPublicProfile = function() {
 }
 
 // Check if user can message another user
-UserSchema.methods.canMessage = function(targetUser) {
+UserSchema.methods.canMessage = function(targetUser: any) {
   if (!targetUser.privacy.allowMessages) return false
 
   switch (targetUser.privacy.allowMessages) {

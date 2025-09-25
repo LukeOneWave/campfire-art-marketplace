@@ -6,7 +6,7 @@ import SwipeStack from '@/components/swipe/SwipeStack'
 import SwipeActions from '@/components/swipe/SwipeActions'
 import { artworkAPI, swipeAPI, ArtworkFilters } from '@/services/api'
 import { Artwork } from '@/types'
-import { useAuthStore } from '@/hooks/useAuthStore'
+import { useAuthStore } from '@/stores/authStore'
 
 interface SwipeStats {
   todaySwipes: number

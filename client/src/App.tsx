@@ -1,5 +1,5 @@
 import { Routes, Route } from 'react-router-dom'
-import { useAuthStore } from '@/hooks/useAuthStore'
+import { useAuthStore } from '@/stores/authStore'
 import Layout from '@/components/layout/Layout'
 import ProtectedRoute from '@/components/auth/ProtectedRoute'
 
